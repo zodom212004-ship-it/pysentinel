@@ -1,4 +1,8 @@
+import csv
 import os
+from datetime import datetime
+
+import requests
 
 from monitor import disk_usage, folder_size, largest_files, human_size
 
@@ -72,3 +76,39 @@ class LargeFileCheck(Check):
         else:
             status = "OK"
         return self.result(status, f"{path} is {human_size(size)}")
+    
+class WebsiteCheck(Check): 
+    def __init__(self, url, slow_ms):
+        super().__init__(url)
+        self.url = url
+        self.slow_ms = slow_ms
+
+    def run(self):
+        code, ms = "", ""
+        try:
+            response = requests.get(self.url, timeout=5)
+            code = response.status_code
+            ms = round(response.elapsed.total_seconds() * 1000)
+            if not 200 <= code < 300:
+                status, detail = "FAIL", f"bad status {code}"
+            elif ms > self.slow_ms:
+                status, detail = "WARN", f"slow: {ms} ms"
+            else:
+                status, detail = "OK", f"{code} in {ms} ms"
+        except requests.exceptions.Timeout:
+            status, detail = "FAIL", "timed out"
+        except requests.exceptions.ConnectionError:
+            status, detail = "FAIL", "could not connect"
+        except requests.exceptions.RequestException as e:
+            status, detail = "FAIL", f"request error: {e}"
+        self.save(code, ms, status)
+        return self.result(status, detail)
+
+    def save(self, code, ms, status):
+        new_file = not os.path.exists("uptime.csv")
+        with open("uptime.csv", "a", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            if new_file:
+                writer.writerow(["time", "url", "status_code", "response_ms", "status"])
+            now = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            writer.writerow([now, self.url, code, ms, status])

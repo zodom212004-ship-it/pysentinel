@@ -1,0 +1,19 @@
+time,url,status_code,response_ms,status
+2026-12-26 14:18:25,https://example.com,200,916,OK
+2026-12-26 14:18:26,https://www.google.com,200,817,OK
+2026-12-26 14:18:26,https://github.com,200,286,OK
+2026-12-26 14:18:27,https://www.python.org,200,398,OK
+2026-12-26 14:18:27,https://pypi.org,200,199,OK
+2026-12-26 14:18:27,https://this-site-does-not-exist-12345.com,,,FAIL
+2026-12-26 14:19:42,https://example.com,,,FAIL
+2026-12-26 14:19:42,https://www.google.com,,,FAIL
+2026-12-26 14:19:42,https://github.com,,,FAIL
+2026-12-26 14:19:42,https://www.python.org,,,FAIL
+2026-12-26 14:19:42,https://pypi.org,,,FAIL
+2026-12-26 14:19:42,https://this-site-does-not-exist-12345.com,,,FAIL
+2026-12-26 14:20:14,https://example.com,200,574,OK
+2026-12-26 14:20:14,https://www.google.com,200,565,OK
+2026-12-26 14:20:17,https://github.com,200,598,OK
+2026-12-26 14:20:17,https://www.python.org,200,211,OK
+2026-12-26 14:20:18,https://pypi.org,200,937,OK
+2026-12-26 14:20:18,https://this-site-does-not-exist-12345.com,,,FAIL

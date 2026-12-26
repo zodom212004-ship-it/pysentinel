@@ -2,5 +2,14 @@
   "folders": ["demo"],
   "min_free_percent": 10,
   "max_folder_mb": 100,
-  "max_file_mb": 6
+  "max_file_mb": 6,
+  "slow_ms": 2000,
+  "sites": [
+    "https://example.com",
+    "https://www.google.com",
+    "https://github.com",
+    "https://www.python.org",
+    "https://pypi.org",
+    "https://this-site-does-not-exist-12345.com"
+  ]
 }
