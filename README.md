@@ -28,6 +28,16 @@ Run checks:      python main.py
 Failure summary: python main.py --summary
 
 Change "folders" in config.json to the folder you want to watch.
+
+## Week 3: Website Uptime Checks
+
+Checks each site in config.json and logs results to uptime.csv.
+
+Install:       python -m pip install -r requirements.txt
+Run checks:    python main.py
+Uptime report: python main.py --report
+
+
 ## Internship
 
 This project was built during the remote [Python internship](https://www.skill-me-intern.in/internships/python?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
