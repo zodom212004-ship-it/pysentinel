@@ -38,6 +38,21 @@ Run checks:    python main.py
 Uptime report: python main.py --report
 
 
+## Week 4: Monitoring, Alerts and Tests
+
+Features: watch mode, alerts after 2 failures in a row,
+recovery messages, alerts.log and an auto-refreshing status.html.
+
+Watch mode: python main.py watch --every 60  (Ctrl+C to stop)
+Run tests:  python -m pytest
+
+Config options (config.json): folders, sites, min_free_percent,
+max_folder_mb, max_file_mb, slow_ms
+
+![Terminal](screenshots/terminal.png)
+![Status page](screenshots/status.png)
+
+
 ## Internship
 
 This project was built during the remote [Python internship](https://www.skill-me-intern.in/internships/python?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.

@@ -228,5 +228,1055 @@
         "detail": "could not connect"
       }
     ]
+  },
+  {
+    "time": "2026-12-26 16:03:58",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 356 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 566 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 384 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 110 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 81 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:04:09",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 271 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 366 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 159 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 84 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 89 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:04:21",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 382 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 602 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 305 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 265 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 202 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:04:33",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 416 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 716 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 306 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 308 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 119 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:04:45",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 279 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 388 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 309 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 193 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 204 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:04:58",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 1431 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 492 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 321 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 202 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 124 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:05:12",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 1723 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 509 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 253 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 306 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 303 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:05:25",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 709 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 717 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 716 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 118 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 81 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:05:37",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 562 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 616 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 141 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 122 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 94 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:05:49",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 651 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 511 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 345 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 69 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 83 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:06:01",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 617 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 613 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 305 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 80 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 87 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:06:13",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 646 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 607 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 253 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 102 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 127 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:06:23",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://github.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:06:33",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://github.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:06:43",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://github.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:06:54",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://github.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:07:04",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://github.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:07:14",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://github.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:07:24",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://github.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "FAIL",
+        "detail": "could not connect"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:07:38",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 589 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "FAIL",
+        "detail": "request error: (\"Connection broken: ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)\", ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 202 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 170 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 155 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 16:07:50",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.5% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      },
+      {
+        "name": "https://example.com",
+        "status": "OK",
+        "detail": "200 in 819 ms"
+      },
+      {
+        "name": "https://www.google.com",
+        "status": "OK",
+        "detail": "200 in 535 ms"
+      },
+      {
+        "name": "https://github.com",
+        "status": "OK",
+        "detail": "200 in 342 ms"
+      },
+      {
+        "name": "https://www.python.org",
+        "status": "OK",
+        "detail": "200 in 83 ms"
+      },
+      {
+        "name": "https://pypi.org",
+        "status": "OK",
+        "detail": "200 in 104 ms"
+      },
+      {
+        "name": "https://this-site-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "could not connect"
+      }
+    ]
   }
 ]
