@@ -18,6 +18,16 @@ Top 5 largest files:
     500.0 KB  demo\data.csv
     300.0 KB  demo\song.mp3
 ```
+
+## Week 2: Configurable Checks
+
+Each check is a class that returns OK, WARN or FAIL.
+Thresholds and folders are set in config.json.
+
+Run checks:      python main.py
+Failure summary: python main.py --summary
+
+Change "folders" in config.json to the folder you want to watch.
 ## Internship
 
 This project was built during the remote [Python internship](https://www.skill-me-intern.in/internships/python?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.

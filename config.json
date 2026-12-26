@@ -1,0 +1,6 @@
+{
+  "folders": ["demo"],
+  "min_free_percent": 10,
+  "max_folder_mb": 100,
+  "max_file_mb": 6
+}

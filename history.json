@@ -1,0 +1,82 @@
+[
+  {
+    "time": "2026-12-26 13:54:10",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.6% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 13:55:22",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.6% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "FAIL",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 13:58:19",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.6% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-26 13:58:25",
+    "results": [
+      {
+        "name": "Disk space",
+        "status": "OK",
+        "detail": "32.6% free"
+      },
+      {
+        "name": "Folder size (demo)",
+        "status": "OK",
+        "detail": "8.8 MB"
+      },
+      {
+        "name": "Large file (demo)",
+        "status": "WARN",
+        "detail": "demo\\video.mp4 is 5.0 MB"
+      }
+    ]
+  }
+]
